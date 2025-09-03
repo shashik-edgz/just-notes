@@ -1,0 +1,3 @@
+# This would be a proper PNG icon file
+# For now, this is a placeholder - you'll need to create a proper 1024x1024 PNG icon
+# and convert it to ICNS format for macOS using: iconutil -c icns icon.iconset
